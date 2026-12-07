@@ -1,0 +1,93 @@
+NLP PRACTICALS 1-6 | SAMPLE OUTPUT
+These are reference runs of the scripts used in the practical PDF.
+
+=== Practical 1 | Text preprocessing ===
+Enter an English sentence: i want to go home.
+Tokens: ['i', 'want', 'to', 'go', 'home', '.']
+After stopword removal: ['want', 'go', 'home']
+Stems: ['want', 'go', 'home']
+Lemmas: ['want', 'go', 'home']
+
+=== Practical 2 | Regular expressions (built-in message) ===
+Original: <b>Order #5357</b> | Contact: example@gmail.com or +91 99999 99999. Thanks! https://example.com/orders
+Order numbers: ['5357']
+Emails: ['example@gmail.com']
+Phones: ['+91 99999 99999']
+Cleaned: Order #5357 | Contact: [EMAIL] or [PHONE]. Thanks!
+
+=== Practical 3 | Text classification ===
+Enter a sentence about sports or technology: today i will play cricket.
+Bag of Words:
+Features in your sentence: {'cricket': 1.0}
+LogisticRegression: accuracy=1.000, macro F1=1.000
+Confusion matrix (sports, technology):
+[[4 0]
+ [0 4]]
+Your sentence: sports
+MultinomialNB: accuracy=1.000, macro F1=1.000
+Confusion matrix (sports, technology):
+[[4 0]
+ [0 4]]
+Your sentence: sports
+
+TF-IDF:
+Features in your sentence: {'cricket': 1.0}
+LogisticRegression: accuracy=1.000, macro F1=1.000
+Confusion matrix (sports, technology):
+[[4 0]
+ [0 4]]
+Your sentence: sports
+MultinomialNB: accuracy=1.000, macro F1=1.000
+Confusion matrix (sports, technology):
+[[4 0]
+ [0 4]]
+Your sentence: sports
+
+=== Practical 4 | Document retrieval ===
+Enter a search query [python text processing]: India
+Doc 1 (0.470): A cricket match between India and Australia.
+Doc 3 (0.363): India wins the cricket series after the final match.
+
+=== Practical 5 | Document clustering ===
+
+KMeans | cosine silhouette: 0.419
+Cluster 1:
+  Python code processes text data
+  Python code helps analyze data
+  Python tools handle text data
+Cluster 2:
+  Garden plants need water
+  Water and sunlight help garden plants
+  Garden plants grow with sunlight
+Cluster 3:
+  Cricket team wins the match
+  Players win a cricket tournament
+  Cricket players train for the match
+
+AgglomerativeClustering | cosine silhouette: 0.419
+Cluster 1:
+  Cricket team wins the match
+  Players win a cricket tournament
+  Cricket players train for the match
+Cluster 2:
+  Garden plants need water
+  Water and sunlight help garden plants
+  Garden plants grow with sunlight
+Cluster 3:
+  Python code processes text data
+  Python code helps analyze data
+  Python tools handle text data
+
+=== Practical 6 | Bigram and trigram language models ===
+
+2-gram probabilities after 'language':
+  models: 0.667
+  processing: 0.333
+Generated: we study natural language models predict words
+Unseen test transitions: 2/12
+
+3-gram probabilities after 'natural language':
+  processing: 0.500
+  models: 0.500
+Generated: we study natural language processing
+Unseen test transitions: 4/12
